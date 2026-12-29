@@ -1,0 +1,62 @@
+html,body {
+  margin: 0 !important;
+  background: transparent !important;
+  overflow: hidden !important;
+}
+
+#log {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 0 !important;
+  font-family: "Segoe UI",Arial,sans-serif !important;
+  font-size: 32px !important;
+  line-height: 1.3 !important;
+}
+
+#log>div {
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  overflow-wrap: anywhere;
+}
+
+#log>div:nth-last-child(n+4) {
+  display: none !important;
+}
+
+#log .meta {
+  display: block !important;
+  width: auto !important;
+  text-align: left !important;
+  padding: 0 0 3px !important;
+  color: #A6B49D !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+}
+
+#log .message {
+  display: block !important;
+  width: auto !important;
+  padding: 0 !important;
+  color: #F2EDE2 !important;
+  font-size: 32px !important;
+  font-weight: 400 !important;
+  text-shadow: none !important;
+}
+
+#log .colon {
+  display: none !important;
+}
+
+#log .badge {
+  height: 18px !important;
+  vertical-align: middle;
+}
+
+#log>div[data-from="Streamlabs" i] {
+  display: none !important;
+}
